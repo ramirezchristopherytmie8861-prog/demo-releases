@@ -1,1 +1,14 @@
-{}
+{
+  "generatedAt": "2026-12-04T03:52:41Z",
+  "products": [
+    {
+      "channels": [
+        "stable"
+      ],
+      "id": "demo",
+      "manifestPath": "products/demo/{channel}.json",
+      "name": "测试产品"
+    }
+  ],
+  "schemaVersion": 2
+}
