@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "productId": "demo",
+  "channel": "stable",
+  "revision": 26,
+  "generatedAt": "2026-11-13T18:09:18Z",
+  "enabled": true,
+  "latestVersion": "1.0.0",
+  "build": 3,
+  "minimumVersion": "",
+  "blockedVersions": [
+    "1.0.0"
+  ],
+  "allowDowngrade": false,
+  "force": false,
+  "forceAfter": "",
+  "rolloutPercent": 100,
+  "rolloutSalt": "1.0.0",
+  "recheckIntervalMinutes": 240,
+  "publishedAt": "2026-11-11T14:54:40Z",
+  "title": "测试标题",
+  "notes": "测试说明",
+  "releasePageUrl": "https://github.com/lindaehuhq/demo-releases/releases/tag/v1.0.0-b3",
+  "assets": {
+    "windows-amd64": {
+      "fileName": "demo-1.0.0-windows-amd64.exe",
+      "size": 18610204,
+      "sha256": "945d1ff8c9653da1a16be49a45d717b41dacbbefa4d87b7ea2a0a7240c35b39c",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/lindaehuhq/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
+        "https://ghfast.top/https://github.com/lindaehuhq/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
+        "https://ghproxy.net/https://github.com/lindaehuhq/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
+        "https://github.com/lindaehuhq/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe"
+      ]
+    }
+  },
+  "announcement": {
+    "enabled": false,
+    "id": "",
+    "message": "",
+    "startsAt": "",
+    "endsAt": ""
+  }
+}
