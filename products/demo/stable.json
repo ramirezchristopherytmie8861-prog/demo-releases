@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "productId": "demo",
   "channel": "stable",
-  "revision": 26,
-  "generatedAt": "2026-11-13T18:09:18Z",
+  "revision": 27,
+  "generatedAt": "2026-12-04T03:52:53Z",
   "enabled": true,
   "latestVersion": "1.0.0",
   "build": 3,
@@ -30,7 +30,11 @@
         "https://gh-proxy.com/https://github.com/lindaehuhq/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
         "https://ghfast.top/https://github.com/lindaehuhq/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
         "https://ghproxy.net/https://github.com/lindaehuhq/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
-        "https://github.com/lindaehuhq/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe"
+        "https://gh-proxy.com/https://github.com/ramirezchristopherytmie8861-prog/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
+        "https://ghfast.top/https://github.com/ramirezchristopherytmie8861-prog/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
+        "https://ghproxy.net/https://github.com/ramirezchristopherytmie8861-prog/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
+        "https://github.com/lindaehuhq/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe",
+        "https://github.com/ramirezchristopherytmie8861-prog/demo-releases/releases/download/v1.0.0-b3/demo-1.0.0-windows-amd64.exe"
       ]
     }
   },
@@ -40,5 +44,10 @@
     "message": "",
     "startsAt": "",
     "endsAt": ""
-  }
+  },
+  "integrityHashes": {
+    "1.0.0": "945d1ff8c9653da1a16be49a45d717b41dacbbefa4d87b7ea2a0a7240c35b39c"
+  },
+  "integrityEnforce": false,
+  "silent": false
 }
